@@ -23,7 +23,7 @@ cat > "$HOME/.shortcuts/share.sh" << 'EOF'
 #!/data/data/com.termux/files/usr/bin/bash
 # Simple File Share Script for Termux Widget
 
-cd "$HOME/storage/shared" || exit 1
+cd ~/storage
 
 # Start a local HTTP server
 python -m http.server 5000 >/dev/null 2>&1 &
@@ -53,3 +53,4 @@ chmod +x "$HOME/.shortcuts/share.sh"
 
 echo "[*] Done!"
 echo "➡️ Now: Add the Termux:Widget to your home screen, then tap 'share.sh' to run the file-sharing server."
+
